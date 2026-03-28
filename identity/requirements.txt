@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+sqlite3
+opencv-contrib-python
+numpy
+python-multipart
+mediapipe

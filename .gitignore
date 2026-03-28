@@ -1,0 +1,33 @@
+# Node.js
+blockchain/node_modules/
+node_modules/
+package-lock.json
+
+# Hardhat
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain/
+blockchain/typechain-types/
+
+# Python
+identity/__pycache__/
+identity/faces/
+identity/voters.db
+.ipynb_checkpoints/
+*.pyc
+venv/
+.venv/
+
+# Environment Variables & Secrets
+.env
+blockchain/.env
+blockchain/relayer/.env
+*.key
+
+# Common OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+.history/
